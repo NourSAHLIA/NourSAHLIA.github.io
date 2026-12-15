@@ -1,0 +1,29 @@
+.mq {
+  overflow: hidden;
+  margin: 0 -5vw 40px;
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+.mq div {
+  display: flex;
+  gap: 12px;
+  width: max-content;
+  animation: mq 40s linear infinite;
+  margin-bottom: 12px;
+}
+.mq .a {
+  animation-direction: reverse;
+}
+.mq span {
+  padding: 9px 20px;
+  border-radius: 99px;
+  background: rgba(14, 30, 52, 0.6);
+  border: 1px solid var(--ln);
+  color: #cdeaff;
+  font-size: 14px;
+}
+@keyframes mq {
+  to {
+    transform: translateX(-50%);
+  }
+}

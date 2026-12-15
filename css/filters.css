@@ -1,0 +1,26 @@
+.fl {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 26px;
+}
+.fl button {
+  font:
+    400 13px Sora,
+    sans-serif;
+  padding: 7px 16px;
+  border-radius: 99px;
+  border: 1px solid var(--ln);
+  background: rgba(10, 22, 40, 0.5);
+  color: var(--mut);
+  cursor: pointer;
+}
+.fl button.on {
+  background: linear-gradient(90deg, #3bb8ff, #7a7cff);
+  color: #fff;
+  border: 0;
+}
+.hide {
+  display: none !important;
+}

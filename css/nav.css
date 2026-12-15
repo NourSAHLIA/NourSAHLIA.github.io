@@ -1,0 +1,81 @@
+nav {
+  position: fixed;
+  top: calc(env(safe-area-inset-top, 0px) + 12px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(1100px, 94vw);
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 99px;
+  background: rgba(10, 22, 40, 0.42);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--ln);
+}
+nav svg {
+  width: 36px;
+  height: 22px;
+  stroke: var(--g);
+  fill: none;
+  stroke-width: 1.6;
+}
+nav .l {
+  display: flex;
+  gap: 2px;
+  margin-left: auto;
+}
+nav a {
+  color: var(--mut);
+  text-decoration: none;
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 99px;
+  transition: 0.3s;
+}
+nav a.on,
+nav a:hover {
+  color: #fff;
+  background: rgba(76, 201, 255, 0.14);
+}
+nav button {
+  background: none;
+  border: 1px solid var(--ln);
+  color: var(--g);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 8px;
+}
+#mb {
+  display: none;
+}
+/* sound button: off by default (dimmed, slashed); on = glowing */
+#snd {
+  position: relative;
+  transition:
+    opacity 0.3s,
+    box-shadow 0.3s,
+    background 0.3s;
+}
+#snd:not(.off) {
+  background: rgba(76, 201, 255, 0.16);
+  box-shadow: 0 0 14px rgba(76, 201, 255, 0.5);
+}
+#snd.off {
+  opacity: 0.55;
+}
+#snd.off::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 22%;
+  width: 1.5px;
+  height: 56%;
+  border-radius: 1px;
+  background: currentColor;
+  transform: translateX(-50%) rotate(45deg);
+}

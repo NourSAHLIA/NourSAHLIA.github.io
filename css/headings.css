@@ -1,0 +1,19 @@
+.h2 {
+  text-align: center;
+  font-size: clamp(30px, 4.6vw, 56px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+.h2 b {
+  font-weight: 700;
+  background: linear-gradient(90deg, hsl(var(--h), 95%, 72%), hsl(calc(var(--h) + 70), 95%, 74%));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.p {
+  text-align: center;
+  color: var(--mut);
+  margin: 10px 0 44px;
+}

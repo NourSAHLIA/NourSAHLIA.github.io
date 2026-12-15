@@ -1,0 +1,79 @@
+/* Opening scene — hero copy stays hidden until js/fx/intro.js reveals it */
+html {
+  scrollbar-gutter: stable;
+}
+nav {
+  transition: opacity 1.4s ease;
+}
+h1,
+.q,
+.kick,
+.sub,
+.bt {
+  transition:
+    opacity 1.4s ease,
+    filter 1.4s ease;
+}
+body.intro {
+  overflow: hidden; /* the first scroll plays the scene instead of moving the page */
+}
+body.intro h1,
+body.intro .q,
+body.intro .kick,
+body.intro .sub,
+body.intro .bt {
+  opacity: 0;
+  filter: blur(8px);
+  pointer-events: none;
+}
+body.intro nav {
+  opacity: 0;
+  pointer-events: none;
+}
+.cue {
+  position: fixed;
+  left: 50%;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 26px);
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background: none;
+  border: 0;
+  color: var(--mut);
+  font:
+    400 11px Sora,
+    sans-serif;
+  letter-spacing: 0.34em;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    opacity 1.2s ease,
+    color 0.3s;
+}
+.cue span {
+  margin-right: -0.34em;
+}
+.cue.show {
+  opacity: 0.9;
+  pointer-events: auto;
+}
+.cue.show svg {
+  animation: cuebob 1.8s ease-in-out infinite;
+}
+.cue:hover {
+  color: #fff;
+}
+.cue.gone {
+  opacity: 0;
+  pointer-events: none;
+}
+@keyframes cuebob {
+  50% {
+    transform: translateY(5px);
+  }
+}

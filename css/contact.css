@@ -1,0 +1,13 @@
+.ct {
+  text-align: center;
+}
+.ct .bt {
+  justify-content: center;
+  margin-top: 18px;
+}
+footer {
+  text-align: center;
+  color: var(--mut);
+  font-size: 13px;
+  padding: 20px 0 40px;
+}

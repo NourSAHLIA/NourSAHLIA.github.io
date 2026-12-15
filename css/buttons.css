@@ -1,0 +1,32 @@
+.bt {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 26px;
+  border-radius: 99px;
+  border: 1px solid var(--ln);
+  color: #fff;
+  text-decoration: none;
+  font:
+    600 14px Sora,
+    sans-serif;
+  background: rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--g);
+}
+.btn.p {
+  color: #fff;
+  margin: 0;
+  background: linear-gradient(90deg, #3bb8ff, #7a7cff);
+  border: 0;
+  box-shadow: 0 0 30px rgba(76, 201, 255, 0.35);
+}

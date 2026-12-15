@@ -1,0 +1,7 @@
+.sec {
+  min-height: 100vh;
+  padding: 110px 5vw 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}

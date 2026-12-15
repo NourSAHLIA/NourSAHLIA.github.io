@@ -1,0 +1,7 @@
+node_modules/
+# your Firebase values, and the file generated from them
+.env
+js/env.js
+
+# built by GitHub Actions, not committed
+dist/

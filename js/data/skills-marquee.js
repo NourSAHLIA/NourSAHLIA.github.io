@@ -1,0 +1,27 @@
+export const MARQUEE_TOP = [
+  'Unity',
+  'C#',
+  'Meta Quest',
+  'Meta XR SDK',
+  'XR Interaction SDK',
+  'Blender',
+  'Three.js',
+  'React',
+  'React Native',
+  'Node.js',
+  'Flutter',
+];
+export const MARQUEE_BOTTOM = [
+  'LLM',
+  'RAG',
+  'ChromaDB',
+  'Ollama',
+  'Sentence Transformers',
+  'Computer Vision',
+  'Python',
+  'Java',
+  'JavaScript',
+  'Firebase',
+  'Git/GitHub',
+  'Figma',
+];

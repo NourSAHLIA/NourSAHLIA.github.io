@@ -1,0 +1,18 @@
+{
+  "name": "nour-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/env.mjs && npx --yes serve .",
+    "build": "node tools/env.mjs && node build.mjs",
+    "lint": "eslint js",
+    "format": "prettier --write \"css/*.css\" \"js/**/*.js\"",
+    "env": "node tools/env.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "eslint": "^10.12.0",
+    "globals": "^17.13.0",
+    "prettier": "^3.9.9"
+  }
+}
